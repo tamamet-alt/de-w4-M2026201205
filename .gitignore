@@ -4,3 +4,4 @@ __pycache__/
 bronze/
 silver/
 *.duckdb
+gold/
