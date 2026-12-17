@@ -13,3 +13,9 @@
 2026-12-17 16:19:14,145 INFO extract Səhifə 5 bronze-a yazıldı: 16 sətir
 2026-12-17 16:19:16,202 INFO extract REQUEST params={'date': '2026-11-03', 'page': 6, 'per_page': 20} status=200 attempt=1
 2026-12-17 16:19:16,213 INFO extract Extract bitdi: day=2026-11-03 sətir=96
+2026-12-17 16:30:26,186 INFO transform Transform silver: 96 sətir giriş, 96 sətir çıxış, 0 atıldı
+2026-12-17 16:30:26,490 INFO transform Transform gold: 4 sətir (sensor x gün)
+2026-12-17 16:36:10,169 INFO load Load day=2026-11-03: 4 sətir upsert edildi, COUNT(*) 0 -> 4
+2026-12-17 16:36:11,652 INFO load Load day=2026-11-03: 4 sətir upsert edildi, COUNT(*) 4 -> 4
+2026-12-17 16:38:17,751 INFO load Load day=2026-11-03: 4 sətir upsert edildi, COUNT(*) 4 -> 4
+2026-12-17 16:38:19,412 INFO load Load day=2026-11-03: 4 sətir upsert edildi, COUNT(*) 4 -> 4
