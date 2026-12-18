@@ -162,3 +162,145 @@
 2026-12-17 17:16:26,337 INFO airflow.sdk.definitions.dag [DAG TEST] running task <TaskInstance: week4_2026201205.load manual__2026-12-17T13:16:17.212642+00:00 [TaskInstanceState.SCHEDULED] ti_id=01a28425-762e-7911-a733-3bd37faac1a2>
 2026-12-17 17:16:26,703 INFO load Load day=2026-11-03: 4 sətir upsert edildi, COUNT(*) 4 -> 4
 2026-12-17 17:16:26,740 INFO airflow.sdk.definitions.dag [DAG TEST] end task task_id=load map_index=-1
+2026-12-18 14:48:49,399 INFO extract Extract başladı: day=2026-11-02
+2026-12-18 14:48:49,483 INFO extract REQUEST params={'date': '2026-11-07', 'page': 1, 'per_page': 20} status=503 attempt=1
+2026-12-18 14:48:49,488 INFO extract REQUEST params={'date': '2026-11-04', 'page': 1, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:49,511 INFO extract Extract başladı: day=2026-12-18
+2026-12-18 14:48:49,650 INFO extract Səhifə 1 bronze-a yazıldı: 20 sətir
+ge': 1, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:49,656 INFO extract REQUEST params={'date': '2026-11-05', 'page': 2, 'per_page': 20} status=429 attempt=1
+2026-12-18 14:48:49,668 WARNING extract WAIT 2.60 san (attempt 1/6)
+1-02', 'page': 2, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:49,675 INFO extract REQUEST params={'date': '2026-11-04', 'page': 2, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:49,720 INFO extract Səhifə 1 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:49,726 INFO extract REQUEST params={'date': '2026-12-18', 'page': 2, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:49,736 INFO extract Səhifə 2 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:49,749 INFO extract Səhifə 2 bronze-a yazıldı: 20 sətir
+ge': 3, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:49,755 INFO extract REQUEST params={'date': '2026-11-04', 'page': 3, 'per_page': 20} status=429 attempt=1
+2026-12-18 14:48:49,768 INFO extract Səhifə 2 bronze-a yazıldı: 20 sətir
+ge': 1, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:49,771 INFO extract REQUEST params={'date': '2026-12-18', 'page': 3, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:49,773 INFO extract Səhifə 3 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:49,785 INFO extract REQUEST params={'date': '2026-11-02', 'pa2026-12-18 14:48:49,787 INFO extract Səhifə 3 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:49,792 INFO extract REQUEST params={'date': '2026-12-18', 'page': 4, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:49,800 WARNING extract WAIT 1.78 san (attempt 1/6)
+2026-12-18 14:48:49,805 INFO extract Səhifə 4 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:49,828 INFO extract REQUEST params={'date': '2026-11-02', 'page': 5, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:49,832 INFO extract REQUEST params={'date': '2026-12-18', 'page': 5, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:49,842 INFO extract Səhifə 5 bronze-a yazıldı: 16 sətir
+2026-12-18 14:48:49,847 INFO extract REQUEST params={'date': '2026-11-02', 'page': 6, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:49,854 INFO extract Səhifə 5 bronze-a yazıldı: 16 sətir
+2026-12-18 14:48:49,858 INFO extract REQUEST params={'date': '2026-12-18', 'page': 6, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:49,859 INFO extract Extract bitdi: day=2026-12-18 sətir=96
+2026-12-18 14:48:49,936 INFO extract Extract başladı: day=2026-11-01
+2026-12-18 14:48:49,946 INFO extract REQUEST params={'date': '2026-11-01', 'page': 1, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:49,960 INFO extract Səhifə 1 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:49,964 INFO extract REQUEST params={'date': '2026-11-01', 'page': 2, 'per_page': 20} status=429 attempt=1
+2026-12-18 14:48:49,966 WARNING extract WAIT 2.68 san (attempt 1/6)
+2026-12-18 14:48:50,946 INFO extract REQUEST params={'date': '2026-11-07', 'page': 1, 'per_page': 20} status=200 attempt=2
+2026-12-18 14:48:51,142 INFO extract Səhifə 1 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:51,162 INFO extract REQUEST params={'date': '2026-11-07', 'page': 2, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:51,302 INFO extract Səhifə 2 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:51,322 INFO extract REQUEST params={'date': '2026-11-07', 'page': 3, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:51,371 INFO extract Səhifə 3 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:51,393 INFO extract REQUEST params={'date': '2026-11-07', 'page': 4, 'per_page': 20} status=503 attempt=1
+2026-12-18 14:48:51,398 WARNING extract WAIT 1.80 san (attempt 1/6)
+2026-12-18 14:48:51,589 INFO extract REQUEST params={'date': '2026-11-06', 'page': 2, 'per_page': 20} status=200 attempt=2
+2026-12-18 14:48:51,720 INFO extract Səhifə 2 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:51,744 INFO extract REQUEST params={'date': '2026-11-06', 'page': 3, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:51,786 INFO extract Səhifə 3 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:51,793 INFO extract REQUEST params={'date': '2026-11-06', 'page': 4, 'per_page': 20} status=503 attempt=1
+2026-12-18 14:48:51,802 WARNING extract WAIT 1.10 san (attempt 1/6)
+2026-12-18 14:48:52,276 INFO extract REQUEST params={'date': '2026-11-05', 'page': 2, 'per_page': 20} status=200 attempt=2
+2026-12-18 14:48:52,287 INFO extract Səhifə 2 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:52,296 INFO extract REQUEST params={'date': '2026-11-05', 'page': 3, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:52,319 INFO extract Səhifə 3 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:52,329 INFO extract REQUEST params={'date': '2026-11-05', 'page': 4, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:52,345 INFO extract Səhifə 4 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:52,351 INFO extract REQUEST params={'date': '2026-11-05', 'page': 5, 'per_page': 20} status=503 attempt=1
+2026-12-18 14:48:52,353 WARNING extract WAIT 1.53 san (attempt 1/6)
+2026-12-18 14:48:52,520 INFO extract REQUEST params={'date': '2026-11-04', 'page': 3, 'per_page': 20} status=200 attempt=2
+2026-12-18 14:48:52,538 INFO extract Səhifə 3 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:52,548 INFO extract REQUEST params={'date': '2026-11-04', 'page': 4, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:52,565 INFO extract Səhifə 4 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:52,581 INFO extract REQUEST params={'date': '2026-11-04', 'page': 5, 'per_page': 20} status=429 attempt=1
+2026-12-18 14:48:52,585 WARNING extract WAIT 2.51 san (attempt 1/6)
+2026-12-18 14:48:52,655 INFO extract REQUEST params={'date': '2026-11-01', 'page': 2, 'per_page': 20} status=200 attempt=2
+2026-12-18 14:48:52,667 INFO extract Səhifə 2 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:52,674 INFO extract REQUEST params={'date': '2026-11-01', 'page': 3, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:52,689 INFO extract Səhifə 3 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:52,698 INFO extract REQUEST params={'date': '2026-11-01', 'page': 4, 'per_page': 20} status=503 attempt=1
+2026-12-18 14:48:52,701 WARNING extract WAIT 1.05 san (attempt 1/6)
+2026-12-18 14:48:52,912 INFO extract REQUEST params={'date': '2026-11-06', 'page': 4, 'per_page': 20} status=200 attempt=2
+2026-12-18 14:48:52,926 INFO extract Səhifə 4 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:52,932 INFO extract REQUEST params={'date': '2026-11-06', 'page': 5, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:52,944 INFO extract Səhifə 5 bronze-a yazıldı: 16 sətir
+2026-12-18 14:48:52,950 INFO extract REQUEST params={'date': '2026-11-06', 'page': 6, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:52,952 INFO extract Extract bitdi: day=2026-11-06 sətir=96
+2026-12-18 14:48:53,214 INFO extract REQUEST params={'date': '2026-11-07', 'page': 4, 'per_page': 20} status=200 attempt=2
+2026-12-18 14:48:53,227 INFO extract Səhifə 4 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:53,235 INFO extract REQUEST params={'date': '2026-11-07', 'page': 5, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:53,249 INFO extract Səhifə 5 bronze-a yazıldı: 16 sətir
+2026-12-18 14:48:53,255 INFO extract REQUEST params={'date': '2026-11-07', 'page': 6, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:53,257 INFO extract Extract bitdi: day=2026-11-07 sətir=96
+2026-12-18 14:48:53,583 INFO transform Transform silver: 96 sətir giriş, 96 sətir çıxış, 0 atıldı
+2026-12-18 14:48:53,585 INFO transform Transform silver: 96 sətir giriş, 96 sətir çıxış, 0 atıldı
+2026-12-18 14:48:53,638 INFO transform Transform gold: 4 sətir (sensor x gün)
+2026-12-18 14:48:53,754 INFO extract REQUEST params={'date': '2026-11-01', 'page': 4, 'per_page': 20} status=200 attempt=2
+2026-12-18 14:48:53,759 INFO extract Səhifə 4 bronze-a yazıldı: 20 sətir
+2026-12-18 14:48:53,772 INFO extract REQUEST params={'date': '2026-11-01', 'page': 5, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:53,779 INFO extract Səhifə 5 bronze-a yazıldı: 16 sətir
+2026-12-18 14:48:53,788 INFO extract REQUEST params={'date': '2026-11-01', 'page': 6, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:53,790 INFO extract Extract bitdi: day=2026-11-01 sətir=96
+2026-12-18 14:48:53,889 INFO extract REQUEST params={'date': '2026-11-05', 'page': 5, 'per_page': 20} status=200 attempt=2
+2026-12-18 14:48:53,921 INFO extract Səhifə 5 bronze-a yazıldı: 16 sətir
+2026-12-18 14:48:53,937 INFO extract REQUEST params={'date': '2026-11-05', 'page': 6, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:53,943 INFO extract Extract bitdi: day=2026-11-05 sətir=96
+2026-12-18 14:48:55,112 INFO extract REQUEST params={'date': '2026-11-04', 'page': 5, 'per_page': 20} status=200 attempt=2
+2026-12-18 14:48:55,122 INFO extract Səhifə 5 bronze-a yazıldı: 16 sətir
+2026-12-18 14:48:55,131 INFO extract REQUEST params={'date': '2026-11-04', 'page': 6, 'per_page': 20} status=200 attempt=1
+2026-12-18 14:48:55,133 INFO extract Extract bitdi: day=2026-11-04 sətir=96
+2026-12-18 14:48:56,018 INFO transform Transform silver: 96 sətir giriş, 96 sətir çıxış, 0 atıldı
+2026-12-18 14:48:56,069 INFO transform Transform silver: 96 sətir giriş, 96 sətir çıxış, 0 atıldı
+2026-12-18 14:48:56,110 INFO transform Transform silver: 96 sətir giriş, 96 sətir çıxış, 0 atıldı
+2026-12-18 14:48:56,120 INFO transform Transform gold: 4 sətir (sensor x gün)
+2026-12-18 14:48:56,172 INFO transform Transform gold: 4 sətir (sensor x gün)
+2026-12-18 14:48:56,210 INFO transform Transform silver: 96 sətir giriş, 96 sətir çıxış, 0 atıldı
+2026-12-18 14:48:56,225 INFO transform Transform gold: 4 sətir (sensor x gün)
+2026-12-18 14:48:56,312 INFO transform Transform gold: 4 sətir (sensor x gün)
+2026-12-18 14:48:56,489 INFO load Load day=2026-11-02: 4 sətir upsert edildi, COUNT(*) 4 -> 8
+2026-12-18 14:48:57,186 INFO transform Transform silver: 96 sətir giriş, 96 sətir çıxış, 0 atıldı
+2026-12-18 14:48:57,268 INFO transform Transform gold: 4 sətir (sensor x gün)
+2026-12-18 14:48:58,905 INFO load Load day=2026-11-05: 4 sətir upsert edildi, COUNT(*) 8 -> 12
+2026-12-18 14:48:59,707 INFO load Load day=2026-11-04: 4 sətir upsert edildi, COUNT(*) 12 -> 16
+2026-12-18 14:49:28,728 INFO load Load day=2026-12-18: 4 sətir upsert edildi, COUNT(*) 16 -> 20
+2026-12-18 14:49:31,279 INFO load Load day=2026-11-06: 4 sətir upsert edildi, COUNT(*) 20 -> 24
+2026-12-18 14:50:02,912 INFO load Load day=2026-11-07: 4 sətir upsert edildi, COUNT(*) 24 -> 28
+2026-12-18 14:50:34,086 INFO load Load day=2026-11-01: 4 sətir upsert edildi, COUNT(*) 28 -> 32
+2026-12-18 15:08:39,463 INFO extract Extract başladı: day=2026-11-03
+2026-12-18 15:08:39,511 INFO extract REQUEST params={'date': '2026-11-03', 'page': 1, 'per_page': 20} status=200 attempt=1
+2026-12-18 15:08:39,535 INFO extract Səhifə 1 bronze-a yazıldı: 20 sətir
+2026-12-18 15:08:39,541 INFO extract REQUEST params={'date': '2026-11-03', 'page': 2, 'per_page': 20} status=429 attempt=1
+2026-12-18 15:08:39,543 WARNING extract WAIT 2.75 san (attempt 1/6)
+2026-12-18 15:08:42,304 INFO extract REQUEST params={'date': '2026-11-03', 'page': 2, 'per_page': 20} status=200 attempt=2
+2026-12-18 15:08:42,350 INFO extract Səhifə 2 bronze-a yazıldı: 20 sətir
+2026-12-18 15:08:42,360 INFO extract REQUEST params={'date': '2026-11-03', 'page': 3, 'per_page': 20} status=200 attempt=1
+2026-12-18 15:08:42,390 INFO extract Səhifə 3 bronze-a yazıldı: 20 sətir
+2026-12-18 15:08:42,398 INFO extract REQUEST params={'date': '2026-11-03', 'page': 4, 'per_page': 20} status=503 attempt=1
+2026-12-18 15:08:42,401 WARNING extract WAIT 1.86 san (attempt 1/6)
+2026-12-18 15:08:44,267 INFO extract REQUEST params={'date': '2026-11-03', 'page': 4, 'per_page': 20} status=200 attempt=2
+2026-12-18 15:08:44,316 INFO extract Səhifə 4 bronze-a yazıldı: 20 sətir
+2026-12-18 15:08:44,323 INFO extract REQUEST params={'date': '2026-11-03', 'page': 5, 'per_page': 20} status=200 attempt=1
+2026-12-18 15:08:44,357 INFO extract Səhifə 5 bronze-a yazıldı: 16 sətir
+2026-12-18 15:08:44,365 INFO extract REQUEST params={'date': '2026-11-03', 'page': 6, 'per_page': 20} status=503 attempt=1
+2026-12-18 15:08:44,368 WARNING extract WAIT 1.98 san (attempt 1/6)
+2026-12-18 15:08:46,360 INFO extract REQUEST params={'date': '2026-11-03', 'page': 6, 'per_page': 20} status=503 attempt=2
+2026-12-18 15:08:46,362 WARNING extract WAIT 2.59 san (attempt 2/6)
+2026-12-18 15:08:48,963 INFO extract REQUEST params={'date': '2026-11-03', 'page': 6, 'per_page': 20} status=503 attempt=3
+2026-12-18 15:08:48,965 WARNING extract WAIT 4.01 san (attempt 3/6)
+2026-12-18 15:08:52,987 INFO extract REQUEST params={'date': '2026-11-03', 'page': 6, 'per_page': 20} status=200 attempt=4
+2026-12-18 15:08:52,998 INFO extract Extract bitdi: day=2026-11-03 sətir=96
+2026-12-18 15:08:55,121 INFO transform Transform silver: 96 sətir giriş, 96 sətir çıxış, 0 atıldı
+2026-12-18 15:08:55,263 INFO transform Transform gold: 4 sətir (sensor x gün)
+2026-12-18 15:08:57,874 INFO load Load day=2026-11-03: 4 sətir upsert edildi, COUNT(*) 32 -> 32
